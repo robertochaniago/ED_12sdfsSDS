@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name" translatable="false">Sultan Props House</string>
+    <string name="sq_ads_id" translatable="false">ca-app-pub-7176354446110070~9660511136</string>
+
+    <!-- PRODUCTION ADS -->
+    <string name="sq_ads_banner_bottom" translatable="false">ca-app-pub-7176354446110070/7162302311</string>
+    <string name="sq_ads_banner_close" translatable="false">ca-app-pub-7176354446110070/2636771932</string>
+    <string name="sq_ads_banner_detail" translatable="false">ca-app-pub-7176354446110070/9114550378</string>
+    <string name="sq_ads_banner_feed" translatable="false">ca-app-pub-7176354446110070/4005693923</string>
+    <string name="sq_ads_interstitial" translatable="false">ca-app-pub-7176354446110070/9010608599</string>
+    <string name="sq_ads_open" translatable="false">ca-app-pub-7176354446110070/8591806190</string>
+    <string name="sq_ads_reward_first" translatable="false">ca-app-pub-7176354446110070/5635320424</string>
+    <string name="sq_ads_reward_other" translatable="false">ca-app-pub-7176354446110070/3009157086</string>
+
+
+    <string name="sq_exit_text">Are you sure you want to exit ?</string>
+    <string name="sq_reward_text">Watch Ad to Get Props ID</string>
+    <string name="sq_btn_reward">Watch Ad</string>
+    <string name="sq_share">Share Props ID</string>
+    <string name="sq_how">How to use ID</string>
+
+    <string name="how_url" translatable="false">https://s.id/1V0Bv</string>
+    <string name="app_url" translatable="false">https://s.id/01Sakura</string>
+
+    <string-array name="sq_app_keyword_1">
+        <item>sultan games</item>
+        <item>sultan the game</item>
+        <item>game of sultans</item>
+        <item>sultan exchange kuwait</item>
+        <item>house of blackjack</item>
+        <item>house call pro</item>
+        <item>house cleaning app</item>
+        <item>house scape</item>
+        <item>house key finder</item>
+    </string-array>
+
+    <string-array name="sq_app_keyword_2">
+        <item>mortgage solutions financial</item>
+        <item>pinjaman online nominal besar</item>
+        <item>vps forex terbaik di indonesia</item>
+        <item>mortgage application</item>
+        <item>auto insurance quotes</item>
+        <item>dedicated server trial</item>
+        <item>mortgage broker</item>
+        <item>motorcycle lawyer</item>
+        <item>asuransi mobil syariah garda oto</item>
+        <item>car insurance quotes</item>
+        <item>online psychology degree</item>
+        <item>credit score help</item>
+    </string-array>
+
+    <!-- DEVELOPMENT ADS
+    <string name="sq_ads_banner_bottom" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="sq_ads_banner_close" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="sq_ads_banner_detail" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="sq_ads_banner_feed" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="sq_ads_interstitial" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="sq_ads_open" translatable="false">ca-app-pub-3940256099942544/3419835294</string>
+    <string name="sq_ads_reward_first" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="sq_ads_reward_other" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    -->
+
+    <string name="title_activity_login" translatable="false">Login SQ Activity</string>
+    <string name="prompt_email" translatable="false">SQ Email</string>
+    <string name="prompt_password" translatable="false">SQ Password</string>
+    <string name="action_sign_in" translatable="false">SQ Sign in or register</string>
+    <string name="action_sign_in_short" translatable="false">SQ Sign in</string>
+    <string name="welcome" translatable="false">"Welcome SQ !"</string>
+    <string name="invalid_username" translatable="false">Not a valid username</string>
+    <string name="invalid_password" translatable="false">Password must be >5 characters</string>
+    <string name="login_failed" translatable="false">"Login failed"</string>
+
+</resources>

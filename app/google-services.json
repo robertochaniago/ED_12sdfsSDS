@@ -1,0 +1,330 @@
+{
+  "project_info": {
+    "project_number": "84854104944",
+    "firebase_url": "https://sqeedul-p1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sqeedul-p1",
+    "storage_bucket": "sqeedul-p1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:3cc48fcf259eec569f65b5",
+        "android_client_info": {
+          "package_name": "com.sq.propsid.sakura.istana"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:e89493a42ebecfdf9f65b5",
+        "android_client_info": {
+          "package_name": "com.sq.propsid.sakura.mixue"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:69c9501805d9ba719f65b5",
+        "android_client_info": {
+          "package_name": "com.sq.propsid.sakura.rumahsultan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:6d4ab88538eb8e449f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.caramendaftarbansosonline"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:6ec1f82f2e70a94f9f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.cicilansampai12bulan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:b7b19140643d5d609f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.kredithp.mudahcepat.credit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:e65bebe0608cac0b9f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.pinjolcepatcair5menit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:4d3e146f44fb64279f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.pinjolgampangdiacc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:b269910720928aa09f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.pinjolmudahcairdancepat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:ab5bb955082c0cf99f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.trikbelajarmatematikacepat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84854104944:android:16c7b9e4e33297219f65b5",
+        "android_client_info": {
+          "package_name": "com.sqeedul.trikhitungcepatmatematika"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmCop5spH_L7SE01MvJny0IElLocCC8Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84854104944-p04ravfqv1hga48fchs8mg07af1bajuj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sq_exit_text">Apa kamu yakin ingin keluar ?</string>
+    <string name="sq_reward_text">Lihat iklan untuk membuka Props ID</string>
+    <string name="sq_btn_reward">Lihat Iklan</string>
+    <string name="sq_share">Bagikan Props ID</string>
+    <string name="sq_how">Cara Menggunakan ID</string>
+</resources>
